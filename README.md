@@ -38,7 +38,7 @@
   <a href="https://saravanprasanna.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-saravanprasanna.vercel.app-FF4500?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a0a00" alt="Portfolio">
   </a>
-  <a href="mailto:wamender007@gmail.com">
+  <a href="mailto:saravanprasanna.10@gmail.com">
     <img src="https://img.shields.io/badge/Email-wamender007@gmail.com-FF8C00?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0a00" alt="Email">
   </a>
 </p>

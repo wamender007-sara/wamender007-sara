@@ -1,57 +1,46 @@
 <!-- ================================================================ -->
-<!--  PROFILE README | SARAVAN PRASANNA K U | FIERY EDITION v2         -->
+<!--  PROFILE README | SARAVAN PRASANNA K U | FIERY EDITION v3         -->
 <!--  Repo name must equal your username (wamender007-sara), public    -->
 <!-- ================================================================ -->
 
 <!-- ========================= HEADER BANNER ========================= -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3d0000,40:B22222,70:FF4500,100:FFA500&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFE9B0&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn">
-    <img alt="SARAVAN PRASANNA K U Banner" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn" width="100%">
-  </picture>
+  <img alt="SARAVAN PRASANNA K U Banner" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=62&descColor=FFFFFF" width="100%">
 </div>
 
 <!-- ============================= TITLE ============================= -->
-<h1 align="center">
-  🔥 Hey there, I'm SARAVAN PRASANNA K U 🔥
-</h1>
+<h1 align="center">🔥 Hey there, I'm SARAVAN PRASANNA K U 🔥</h1>
 
 <!-- ========================== TYPING SVG =========================== -->
-<div align="center">
+<p align="center">
   <a href="https://github.com/wamender007-sara">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF6A00&center=true&vCenter=true&width=720&height=50&lines=AI+Engineer+%F0%9F%A4%96;B.Tech+%7C+AI+%26+Data+Science+%F0%9F%8E%93;Building+Autonomous+Systems+%E2%9A%A1;IoT+%2B+Computer+Vision+%2B+Deep+Learning+%F0%9F%94%A5;Turning+Ideas+into+Blazing+Software+%F0%9F%9A%80" alt="Typing animation">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF6A00&center=true&vCenter=true&repeat=true&width=620&height=45&lines=AI+Engineer+%F0%9F%A4%96;B.Tech+%7C+AI+%26+Data+Science+%F0%9F%8E%93;Building+Autonomous+Systems+%E2%9A%A1;IoT+%2B+Computer+Vision+%2B+Deep+Learning+%F0%9F%94%A5;Turning+Ideas+into+Blazing+Software+%F0%9F%9A%80" alt="Typing animation">
   </a>
-</div>
-
-<br>
+</p>
 
 <!-- ============================ BADGES ============================= -->
-<div align="center">
+<p align="center">
   <a href="https://github.com/wamender007-sara?tab=followers">
     <img src="https://img.shields.io/github/followers/wamender007-sara?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a0a00&color=FF4500" alt="Followers">
   </a>
-  &nbsp;
   <a href="https://github.com/wamender007-sara/SIHI037-SIH-PROJECT-TOURISM-SURAKSHA-YATRA">
     <img src="https://img.shields.io/github/stars/wamender007-sara/SIHI037-SIH-PROJECT-TOURISM-SURAKSHA-YATRA?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1a0a00&color=FF8C00" alt="Stars">
   </a>
-  &nbsp;
   <img src="https://komarev.com/ghpvc/?username=wamender007-sara&style=for-the-badge&label=Profile+Views&labelColor=1a0a00&color=FFB300" alt="Profile Views">
-</div>
+</p>
 
-<br>
-
-<div align="center">
-  <a href="https://portfolio-saravan-prasanna.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-%F0%9F%94%A5-FF4500?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a0a00" alt="Portfolio">
+<p align="center">
+  <a href="https://saravanprasanna.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-saravanprasanna.vercel.app-FF4500?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a0a00" alt="Portfolio">
   </a>
-</div>
+  <a href="mailto:wamender007@gmail.com">
+    <img src="https://img.shields.io/badge/Email-wamender007@gmail.com-FF8C00?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0a00" alt="Email">
+  </a>
+</p>
 
-<br>
-
-<div align="center">
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
-</div>
+</p>
 
 <!-- ============================ ABOUT ME =========================== -->
 <h2 align="center">🔥 About Me 🔥</h2>
@@ -64,11 +53,11 @@
       </p>
       <p>
         🔭 &nbsp;Currently building &nbsp;→&nbsp; <b>AI-powered safety, civic and smart-city systems</b><br>
-        🌱 &nbsp;Currently learning &nbsp;→&nbsp; <b>YOUR LEARNING GOALS</b><br>
+        🌱 &nbsp;Currently learning &nbsp;→&nbsp; <b>Agentic AI, LLM apps and edge AI deployment</b><br>
         🤝 &nbsp;Open to collaborate on &nbsp;→&nbsp; <b>AI, IoT and computer vision projects</b><br>
         💬 &nbsp;Ask me about &nbsp;→&nbsp; <b>Python, OpenCV, deep learning and full-stack apps</b><br>
         📍 &nbsp;Based in &nbsp;→&nbsp; <b>Coimbatore, India</b><br>
-        ⚡ &nbsp;Fun fact &nbsp;→&nbsp; <b>YOUR FUN FACT</b>
+        ⚡ &nbsp;Fun fact &nbsp;→&nbsp; <b>I turn real-world problems into working prototypes</b>
       </p>
       <p>
         <i>"Write code that humans can read and users can love."</i>
@@ -82,28 +71,73 @@
 
 <br>
 
-<!-- =========================== TECH STACK ========================== -->
-<h2 align="center">⚡ Tech Stack ⚡</h2>
+<!-- ============================ WHAT I DO ========================== -->
+<h2 align="center">🎯 What I Do 🎯</h2>
 
-<div align="center">
-  <b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,c,cpp&perline=6" alt="Languages">
-  <br><br>
-  <b>AI, ML and Computer Vision</b><br><br>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,pandas,numpy&perline=6" alt="AI and ML">
-  <br><br>
-  <b>Web and Backend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask,tailwind&perline=7" alt="Web and Backend">
-  <br><br>
-  <b>Databases, IoT and Tools</b><br><br>
-  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,mysql,firebase,arduino,raspberrypi,git,github,vercel,vscode,linux&perline=11" alt="Databases, IoT and Tools">
-</div>
+<table align="center" width="100%" border="0" cellspacing="0" cellpadding="12">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🤖 AI &amp; Deep Learning</h3>
+      <p>Training and deploying models for recognition, emotion analytics and risk prediction.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>👁️ Computer Vision</h3>
+      <p>Real-time face and emotion detection pipelines using Python and OpenCV.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>📡 IoT &amp; Autonomous Systems</h3>
+      <p>Connecting sensors, GPS telemetry and AI into self-responding systems.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🌐 Full-Stack Web</h3>
+      <p>Fast, responsive apps with TypeScript, JavaScript, HTML and CSS.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🔐 Privacy-First Design</h3>
+      <p>Edge-computed tools that keep user data inside the browser.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🏙️ Smart-City Solutions</h3>
+      <p>Civic, transit and tourism platforms that solve everyday public problems.</p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-<div align="center">
+<!-- =========================== TECH STACK ========================== -->
+<h2 align="center">⚡ Tech Stack ⚡</h2>
+
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,c,cpp&perline=6" alt="Languages">
+</p>
+
+<p align="center"><b>AI, ML and Computer Vision</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&perline=4" alt="AI and ML">
+</p>
+
+<p align="center"><b>Web and Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask,tailwind&perline=7" alt="Web and Backend">
+</p>
+
+<p align="center"><b>Databases and IoT</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,mysql,firebase,arduino,raspberrypi&perline=6" alt="Databases and IoT">
+</p>
+
+<p align="center"><b>Tools and Platforms</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,linux,docker&perline=6" alt="Tools and Platforms">
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
-</div>
+</p>
 
 <!-- ======================= FEATURED PROJECTS ======================= -->
 <h2 align="center">🚀 Featured Projects 🚀</h2>
@@ -141,76 +175,51 @@
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/wamender007-sara/Portfolio_Saravan_Prasanna">Personal Portfolio</a></h3>
-      <p>My portfolio website showcasing projects and skills.<br><a href="https://portfolio-saravan-prasanna.vercel.app/">Live site</a></p>
+      <p>My portfolio website showcasing projects and skills.<br><a href="https://saravanprasanna.vercel.app">saravanprasanna.vercel.app</a></p>
       <img src="https://img.shields.io/badge/HTML-FFB300?style=flat-square&logo=html5&logoColor=black" alt="HTML">
     </td>
   </tr>
 </table>
 
-<br>
-
-<div align="center">
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
-</div>
+</p>
+
+<!-- ======================= CURRENTLY EXPLORING ===================== -->
+<h2 align="center">🧭 Currently Exploring 🧭</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Agentic%20AI-In%20Progress-FF4500?style=for-the-badge&labelColor=1a0a00" alt="Agentic AI">
+  <img src="https://img.shields.io/badge/LLM%20Apps-In%20Progress-FF6A00?style=for-the-badge&labelColor=1a0a00" alt="LLM Apps">
+  <img src="https://img.shields.io/badge/Edge%20AI-In%20Progress-FF8C00?style=for-the-badge&labelColor=1a0a00" alt="Edge AI">
+  <img src="https://img.shields.io/badge/System%20Design-In%20Progress-FFB300?style=for-the-badge&labelColor=1a0a00" alt="System Design">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
+</p>
 
 <!-- ========================= GITHUB ANALYTICS ====================== -->
 <h2 align="center">📊 GitHub Analytics 📊</h2>
 
-<div align="center">
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=wamender007-sara&theme=dark&background=0D111700&ring=FF4500&fire=FFB300&currStreakNum=FFD27F&currStreakLabel=FF6A00&sideNums=FFD27F&sideLabels=FF8C00&dates=B0B0B0&stroke=FF4500&border=FF4500&border_radius=18" alt="GitHub Streak" height="175">
-</div>
+</p>
 
-<br>
+<p align="center">
+  <img src="https://ghchart.rshah.org/FF4500/wamender007-sara" alt="Contribution chart" width="85%">
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wamender007-sara&bg_color=0D1117&color=FF8C00&line=FF4500&point=FFD700&area=true&area_color=FF4500&title_color=FFB300&hide_border=true&radius=18" alt="Contribution Activity Graph" width="95%">
-</div>
-
-<br>
-
-<div align="center">
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
-</div>
+</p>
 
 <!-- ======================= CONTRIBUTION SNAKE ====================== -->
 <h2 align="center">🐍 Contribution Snake 🐍</h2>
 
 <!--
-  GitHub Action (Platane/snk) generates the snake SVGs.
-  1. Create the file: .github/workflows/snake.yml
-  2. Paste the content below
-  3. Go to Actions, select "Generate Snake", click Run workflow once
-  The snake will not appear until this has run successfully.
-
-  name: Generate Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-    push:
-      branches: [main]
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      timeout-minutes: 10
-      steps:
-        - uses: Platane/snk/svg-only@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-snake.svg
-              dist/github-snake-dark.svg?palette=github-dark
-        - uses: crazy-max/ghaction-github-pages@v3.1.0
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  The snake is generated by the GitHub Action in .github/workflows/snake.yml
+  It appears after the workflow has run once (Actions tab -> Generate Snake -> Run workflow).
 -->
 
 <div align="center">
@@ -221,11 +230,9 @@
   </picture>
 </div>
 
-<br>
-
-<div align="center">
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
-</div>
+</p>
 
 <!-- ============================= CONNECT =========================== -->
 <h2 align="center">🔥 Let's Connect 🔥</h2>
@@ -234,7 +241,7 @@
   <i>Open to collaborations, internships, ideas, and a good conversation about AI.</i>
 </p>
 
-<div align="center">
+<p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-B22222?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -250,15 +257,16 @@
   <a href="https://www.youtube.com/@YOUR_YOUTUBE" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF8C00?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:wamender007@gmail.com">
     <img src="https://img.shields.io/badge/Email-FFB300?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
   </a>
-</div>
+</p>
 
-<br>
-
-<div align="center">
+<p align="center">
   <sub>🔥 Thanks for stopping by. Leave a ⭐ if you liked what you saw!</sub>
-</div>
+</p>
 
-<br>
+<!-- ============================== FOOTER =========================== -->
+<div align="center">
+  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC107,35:FF6A00,70:DC3C14,100:8B0000&height=140&section=footer" width="100%">
+</div>

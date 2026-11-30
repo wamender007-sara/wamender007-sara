@@ -1,15 +1,14 @@
 <!-- ================================================================ -->
-<!--  PROFILE README | SARAVAN PRASANNA K U | FIERY EDITION            -->
-<!--  Replace every `wamender007-sara` with your GitHub username        -->
-<!--  Repo name must equal your username and be public                 -->
+<!--  PROFILE README | SARAVAN PRASANNA K U | FIERY EDITION v2         -->
+<!--  Repo name must equal your username (wamender007-sara), public    -->
 <!-- ================================================================ -->
 
 <!-- ========================= HEADER BANNER ========================= -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3d0000,40:B22222,70:FF4500,100:FFA500&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFE9B0&fontAlignY=38&desc=Developer%20%7C%20Creator%20%7C%20Lifelong%20Learner&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Creator%20%7C%20Lifelong%20Learner&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn">
-    <img alt="SARAVAN PRASANNA K U Banner" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Creator%20%7C%20Lifelong%20Learner&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3d0000,40:B22222,70:FF4500,100:FFA500&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFE9B0&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn">
+    <img alt="SARAVAN PRASANNA K U Banner" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:8B0000,40:DC3C14,70:FF6A00,100:FFC107&text=SARAVAN%20PRASANNA%20K%20U&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Autonomous%20Systems&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn" width="100%">
   </picture>
 </div>
 
@@ -21,7 +20,7 @@
 <!-- ========================== TYPING SVG =========================== -->
 <div align="center">
   <a href="https://github.com/wamender007-sara">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF6A00&center=true&vCenter=true&width=700&height=50&lines=Full+Stack+Developer+%F0%9F%92%BB;Open+Source+Enthusiast+%F0%9F%94%A5;Turning+Ideas+into+Blazing+Software+%E2%9A%A1;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing animation">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF6A00&center=true&vCenter=true&width=720&height=50&lines=AI+Engineer+%F0%9F%A4%96;B.Tech+%7C+AI+%26+Data+Science+%F0%9F%8E%93;Building+Autonomous+Systems+%E2%9A%A1;IoT+%2B+Computer+Vision+%2B+Deep+Learning+%F0%9F%94%A5;Turning+Ideas+into+Blazing+Software+%F0%9F%9A%80" alt="Typing animation">
   </a>
 </div>
 
@@ -33,11 +32,19 @@
     <img src="https://img.shields.io/github/followers/wamender007-sara?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a0a00&color=FF4500" alt="Followers">
   </a>
   &nbsp;
-  <a href="https://github.com/wamender007-sara?tab=repositories">
-    <img src="https://img.shields.io/github/stars/wamender007-sara/YOUR_BEST_REPO?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1a0a00&color=FF8C00" alt="Stars">
+  <a href="https://github.com/wamender007-sara/SIHI037-SIH-PROJECT-TOURISM-SURAKSHA-YATRA">
+    <img src="https://img.shields.io/github/stars/wamender007-sara/SIHI037-SIH-PROJECT-TOURISM-SURAKSHA-YATRA?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1a0a00&color=FF8C00" alt="Stars">
   </a>
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=wamender007-sara&style=for-the-badge&label=Profile+Views&labelColor=1a0a00&color=FFB300" alt="Profile Views">
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://portfolio-saravan-prasanna.vercel.app/">
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-%F0%9F%94%A5-FF4500?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a0a00" alt="Portfolio">
+  </a>
 </div>
 
 <br>
@@ -53,14 +60,14 @@
   <tr>
     <td width="65%" valign="middle">
       <p>
-        👋 &nbsp;Hi! I'm <b>SARAVAN PRASANNA K U</b>, a developer who loves crafting clean, powerful and useful software.
+        👋 &nbsp;Hi! I'm <b>SARAVAN PRASANNA K U</b>, an innovative <b>AI Engineer</b> and <b>B.Tech student (AI &amp; Data Science)</b> with hands-on experience building autonomous systems, IoT-integrated AI and computer vision applications.
       </p>
       <p>
-        🔭 &nbsp;Currently building &nbsp;→&nbsp; <b>YOUR CURRENT PROJECT</b><br>
+        🔭 &nbsp;Currently building &nbsp;→&nbsp; <b>AI-powered safety, civic and smart-city systems</b><br>
         🌱 &nbsp;Currently learning &nbsp;→&nbsp; <b>YOUR LEARNING GOALS</b><br>
-        🤝 &nbsp;Open to collaborate on &nbsp;→&nbsp; <b>YOUR INTERESTS</b><br>
-        💬 &nbsp;Ask me about &nbsp;→&nbsp; <b>YOUR EXPERTISE</b><br>
-        📍 &nbsp;Based in &nbsp;→&nbsp; <b>YOUR LOCATION</b><br>
+        🤝 &nbsp;Open to collaborate on &nbsp;→&nbsp; <b>AI, IoT and computer vision projects</b><br>
+        💬 &nbsp;Ask me about &nbsp;→&nbsp; <b>Python, OpenCV, deep learning and full-stack apps</b><br>
+        📍 &nbsp;Based in &nbsp;→&nbsp; <b>Coimbatore, India</b><br>
         ⚡ &nbsp;Fun fact &nbsp;→&nbsp; <b>YOUR FUN FACT</b>
       </p>
       <p>
@@ -68,7 +75,7 @@
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/wamender007-sara/wamender007-sara/main/assets/profile.png" alt="SARAVAN PRASANNA K U" width="100%">
+      <img src="https://avatars.githubusercontent.com/u/276682607?v=4" alt="SARAVAN PRASANNA K U" width="100%">
     </td>
   </tr>
 </table>
@@ -80,17 +87,65 @@
 
 <div align="center">
   <b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,php&perline=7" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,c,cpp&perline=6" alt="Languages">
   <br><br>
-  <b>Frontend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,sass,bootstrap,figma&perline=8" alt="Frontend">
+  <b>AI, ML and Computer Vision</b><br><br>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,pandas,numpy&perline=6" alt="AI and ML">
   <br><br>
-  <b>Backend and Databases</b><br><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres,firebase,redis&perline=9" alt="Backend and Databases">
+  <b>Web and Backend</b><br><br>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask,tailwind&perline=7" alt="Web and Backend">
   <br><br>
-  <b>Tools and Platforms</b><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vercel,postman,vscode,npm&perline=9" alt="Tools and Platforms">
+  <b>Databases, IoT and Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,mysql,firebase,arduino,raspberrypi,git,github,vercel,vscode,linux&perline=11" alt="Databases, IoT and Tools">
 </div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B0000,35:FF4500,70:FF8C00,100:FFD700" width="75%" alt="divider">
+</div>
+
+<!-- ======================= FEATURED PROJECTS ======================= -->
+<h2 align="center">🚀 Featured Projects 🚀</h2>
+
+<table align="center" width="100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰️ <a href="https://github.com/wamender007-sara/SIHI037-SIH-PROJECT-TOURISM-SURAKSHA-YATRA">Suraksha Yatra</a></h3>
+      <p>Scalable AI-powered tourist safety infrastructure combining satellite connectivity, predictive risk modeling and blockchain logging for remote regions of India.</p>
+      <img src="https://img.shields.io/badge/TypeScript-FF4500?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏙️ <a href="https://github.com/wamender007-sara/Sentinexa">Sentinexa</a></h3>
+      <p>Autonomous municipal incident engine that turns passive civic complaint tickets into a unified, real-time response network for emergencies and hazards.</p>
+      <img src="https://img.shields.io/badge/JavaScript-FF8C00?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎭 <a href="https://github.com/wamender007-sara/Al-Based-Smart-Attendance-and-Emotion-Analytics-System">Smart Attendance and Emotion Analytics</a></h3>
+      <p>Face-recognition attendance paired with real-time facial emotion tracking, built with Python, OpenCV, SQLite and deep learning models.</p>
+      <img src="https://img.shields.io/badge/Python-DC3C14?style=flat-square&logo=python&logoColor=white" alt="Python">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚌 <a href="https://github.com/wamender007-sara/Smart-Rural-Bus-Tracking-System">Smart Rural Bus Tracking</a></h3>
+      <p>Real-time transit platform with a 3D satellite passenger tracker, QR e-ticketing and a conductor POS system with live GPS telemetry.</p>
+      <img src="https://img.shields.io/badge/HTML-FFB300?style=flat-square&logo=html5&logoColor=black" alt="HTML">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📄 <a href="https://github.com/wamender007-sara/Resume-Analyser-System">Resume Analyser System</a></h3>
+      <p>Privacy-first, edge-computed platform that tackles ATS rejection and placement bottlenecks while keeping all data inside browser memory.</p>
+      <img src="https://img.shields.io/badge/JavaScript-FF8C00?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/wamender007-sara/Portfolio_Saravan_Prasanna">Personal Portfolio</a></h3>
+      <p>My portfolio website showcasing projects and skills.<br><a href="https://portfolio-saravan-prasanna.vercel.app/">Live site</a></p>
+      <img src="https://img.shields.io/badge/HTML-FFB300?style=flat-square&logo=html5&logoColor=black" alt="HTML">
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -125,6 +180,7 @@
   1. Create the file: .github/workflows/snake.yml
   2. Paste the content below
   3. Go to Actions, select "Generate Snake", click Run workflow once
+  The snake will not appear until this has run successfully.
 
   name: Generate Snake
 
@@ -175,7 +231,7 @@
 <h2 align="center">🔥 Let's Connect 🔥</h2>
 
 <p align="center">
-  <i>Open to collaborations, ideas, and a good conversation about code.</i>
+  <i>Open to collaborations, internships, ideas, and a good conversation about AI.</i>
 </p>
 
 <div align="center">
@@ -206,12 +262,3 @@
 </div>
 
 <br>
-
-<!-- ============================== FOOTER =========================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFA500,35:FF4500,70:B22222,100:3d0000&height=150&section=footer&animation=twinkling">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFC107,35:FF6A00,70:DC3C14,100:8B0000&height=150&section=footer&animation=twinkling">
-    <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC107,35:FF6A00,70:DC3C14,100:8B0000&height=150&section=footer&animation=twinkling" width="100%">
-  </picture>
-</div>

@@ -287,24 +287,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-B22222?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://x.com/YOUR_X_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/X-DC3C14?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FF4500?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-FF6A00?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-  </a>
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF8C00?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="mailto:wamender007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FFB300?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
-  </a>
+  <a href="https://www.linkedin.com/in/saravan-prasanna-k-u-a9b0723b2/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-B22222?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/s_a_r_a_v_a_n._.10/" target="_blank"><img src="https://img.shields.io/badge/Instagram-FF4500?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  &nbsp;
+  <a href="mailto:wamender007@gmail.com"><img src="https://img.shields.io/badge/Email-FFB300?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
 </p>
 
 <!-- ===================== BOTTOM ANIMATED MESSAGE =================== -->
